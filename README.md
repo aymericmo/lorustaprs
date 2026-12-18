@@ -20,6 +20,8 @@ sudo usermod -a -G dialout $USER
 ```bash
 cargo install espup espflash cargo-generate ldproxy
 espup install
+source ~/export-esp.sh
+cargo build
 . $HOME/export-esp.sh #You can add this to .bashrc
 ```
 ### Upload & run 
