@@ -1,0 +1,8 @@
+[env]
+WIFI_SSID = "MonReseauWiFi"
+WIFI_PASS = "MonMotDePasse"
+APRS_CALLSIGN = "F4XXX-10"
+APRS_PASSCODE = "12345"
+APRS_SERVER = "euro.aprs2.net:14580"
+LORA_FREQ = "433775000"
+LORA_SF = "12"
